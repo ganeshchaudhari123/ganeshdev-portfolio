@@ -1,0 +1,177 @@
+* {
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+
+a {
+    text-decoration: none;
+}
+
+#ganesh {
+    color: aliceblue;
+}
+
+#ganesh:hover{
+    color: rgb(76, 244, 25);
+}
+
+
+
+.navigation {
+    display: flex;
+    justify-content: space-between;
+    margin: 0px 45px;
+    margin-top: 2rem;
+    background-color: rgb(41, 24, 24);
+    padding: 1rem;
+    border-radius: 10px;
+}
+
+.ul-list {
+    display: flex;
+    gap: 8rem;
+    list-style: none;
+    margin-top: 5px;
+}
+
+.ul-list li a {
+    color: white;
+}
+
+.ul-list li a:hover{
+    color: rgb(76, 244, 25);
+}
+
+
+.btn {
+    height: 10px;
+    width: 15px;
+    margin-right: 40px;
+    border: none;
+    margin-top: 5px;
+    color: white;
+
+}
+
+.btn:hover{
+    color: rgb(76, 244, 25);
+}
+
+
+.contain {
+    display: flex;
+    margin: 0px 45px;
+    margin-top: 3rem;
+    justify-content: space-evenly;
+}
+
+#image {
+    width: 350px;
+    height: 450px;
+    border-radius: 10px;
+    margin-right: 100px;
+}
+
+#image:hover {
+    border: 2px solid blue;
+}
+
+
+
+.text {
+    margin-left: 100px;
+}
+
+.name {
+    font-size: 50px;
+    margin-top: 50px;
+    text-shadow: 2px 4px 5px blue;
+}
+
+.data {
+    margin-top: 30px;
+    max-width: 80%;
+    font-size: 25px;
+}
+
+.card-img {
+    width: 280px;
+    height: 300px;
+    border-radius: 10px;
+}
+
+.card-img2 {
+    width: 250px;
+    height: 300px;
+    border-radius: 10px;
+    margin-left: 30px;
+}
+
+.card-img3 {
+    width: 290px;
+    height: 300px;
+    border-radius: 10px;
+    margin-left: 5px;
+    margin-top: 2px;
+}
+
+.card1 {
+    width: 300px;
+    height: 420px;
+    border: 1px solid black;
+    border-radius: 7px;
+}
+
+.card1:hover {
+    border: 1.5px solid blue;
+}
+
+.card-title {
+    margin-left: 1rem;
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+
+.Description {
+    margin-left: 1rem;
+    width: 80%;
+}
+
+.card-container {
+    display: flex;
+    gap: 5rem;
+    margin-top: 3rem;
+    justify-content: space-evenly;
+    margin-bottom: 4rem;
+}
+
+.work-titles {
+    font-size: 70px;
+    justify-self: center;
+    margin-top: 3rem;
+    text-shadow: 2px 2px 5px black;
+}
+
+.exp {
+    margin-top: 4rem;
+    display: flex;
+    justify-content: space-evenly;
+    margin-bottom: 4rem;
+}
+
+footer{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100px;
+    width: 100vw;
+    background-color: rgb(41, 24, 24);
+}
+
+.footer-text{
+
+    color: white;
+    align-items: center;
+
+}
